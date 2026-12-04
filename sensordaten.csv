@@ -1,0 +1,6 @@
+name,temperatur,leistung_kw,status
+Pumpe A,85,45,Aktiv
+Motor B,65,75,Aktiv
+Kompressor C,95,120,Aktiv
+Pumpe D,25,30,Wartung
+Motor E,72,55,Aktiv
